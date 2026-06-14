@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Havok
+GenericName=Matrix Voice & Video Client
+Comment=Discord-style Matrix client with voice, video, and screen share
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Network;InstantMessaging;
+StartupWMClass=dev.hamzakarhat.havok
+StartupNotify=true
